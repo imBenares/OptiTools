@@ -1,0 +1,13 @@
+{
+  "itemGroup.optitools": "Example Mod Tab",
+  "block.optitools.example_block": "Example Block",
+  "item.optitools.example_item": "Example Item",
+
+  "optitools.configuration.title": "OptiTools Configs",
+  "optitools.configuration.section.optitools.common.toml": "OptiTools Configs",
+  "optitools.configuration.section.optitools.common.toml.title": "OptiTools Configs",
+  "optitools.configuration.items": "Item List",
+  "optitools.configuration.logDirtBlock": "Log Dirt Block",
+  "optitools.configuration.magicNumberIntroduction": "Magic Number Text",
+  "optitools.configuration.magicNumber": "Magic Number"
+}
