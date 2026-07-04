@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.optitools.optitoolsmods.Zoom.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ZoomMixin",
+    "MouseMixin",
+    "PlayerInventoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
